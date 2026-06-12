@@ -1,0 +1,18 @@
+{
+  "name": "mern-auth-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN authentication system with secure login, registration, protected routes, and role-based access control.",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace server"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
